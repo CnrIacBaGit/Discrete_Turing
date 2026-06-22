@@ -4,7 +4,7 @@ Angela Monti Institute for Applied Mathematics (IAC), CNR, Bari, Italy. Mail: an
 
 Discrete Turing is a Matlab routine (version R2024b) that reproduces the figures of
 
-A. Monti, F. Diele, C. Marangi, Matrix-oriented splitting methods for discrete Turing instability in the Gierer–Meinhardt model (preprint, 2026).
+A. Monti, F. Diele, C. Marangi, Turing-region preservation in matrix-oriented splitting methods for reaction–diffusion systems (preprint, 2026).
 
 The repository contains:
 - gm_ic.mat data file for the initial conditions used for the spatial patterns of **Figure 1**
@@ -27,6 +27,6 @@ The routine has been implemented and developed by Angela Monti and Fasma Diele. 
 
 When utilizing this codebase, please cite the following publication
 
-A. Monti, F. Diele, C. Marangi, Matrix-oriented splitting methods for discrete Turing instability in the Gierer–Meinhardt model (preprint, 2026).
+A. Monti, F. Diele, C. Marangi, Turing-region preservation in matrix-oriented splitting methods for reaction–diffusion systems (preprint, 2026).
 
 The complete description of the model and numerical methods is available in the cited publication.
